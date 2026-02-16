@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# CLion / IntelliJ
+.idea/
+
+# CMake build folder
+cmake-build-*/
+
